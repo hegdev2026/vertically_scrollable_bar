@@ -1,5 +1,10 @@
 # Vertically Scrollable Bar
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hegdev2026/vertically_scrollable_bar/main/doc/demo.gif" alt="vertically_scrollable_bar demo">
+</p>
+
+
 ![vsb](https://github.com/user-attachments/assets/07042c13-4bf1-4d8f-9b33-2c02bdb5f1fd)
 
 ![vsb1](https://github.com/user-attachments/assets/90c42538-1d3d-4725-af11-a0fe623df517)
